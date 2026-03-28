@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<body style="text-align:center; margin-top:50px; font-family:Arial;">
+
+<h2>Birthday App 🎉</h2>
+
+<input id="name" placeholder="Enter name"><br><br>
+<input id="age" placeholder="Enter age"><br><br>
+
+<button onclick="go()">Click</button>
+
+<p id="out"></p>
+
+<script>
+function go(){
+  let n = document.getElementById("name").value;
+  let a = document.getElementById("age").value;
+
+  document.getElementById("out").innerText =
+  "Kaisa ha madarchod ke " + n + "\n" + a + " saal ke berozgar madarchod";
+}
+</script>
+
+</body>
+</html>
